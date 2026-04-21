@@ -1,16 +1,165 @@
-# React + Vite
+# 🛒 Amazon Clone (React + Vite + Tailwind CSS)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive **Amazon Clone** built using **React.js (Vite)** and **Tailwind CSS**. This project replicates core Amazon UI features like product listing, search bar, cart UI, and responsive layout.
 
-Currently, two official plugins are available:
+---
+## 🧰 Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* ⚛️ React.js (Vite)
+* ⚡ Vite (Fast build tool)
+* 🎨 Tailwind CSS
+* 🔁 React Router DOM
+* 🧠 Context API (State Management)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+* Amazon-like homepage UI
+* Search bar with category dropdown
+* Add to Cart functionality
+* Responsive design (mobile + desktop)
+* Navbar with location, account, cart
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📁 Folder Structure
+
+```bash
+amazon-clone/
+│
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   └── navbar/
+│   ├── pages/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── vite.config.js
+├── package.json
+└── README.md
+```
+
+---
+
+## ⚙️ Project Setup (Vite + React)
+
+### 1. Create project
+
+```bash
+npm create vite@latest amazon-clone
+```
+
+### 2. Select options
+
+* Framework: React
+* Variant: JavaScript
+
+### 3. Move into project
+
+```bash
+cd amazon-clone
+```
+
+### 4. Install dependencies
+
+```bash
+npm install
+```
+
+### 5. Start server
+
+```bash
+npm run dev
+```
+
+---
+
+## 🎨 Tailwind CSS Installation (IMPORTANT)
+
+### 1. Install Tailwind
+
+```bash
+npm install -D tailwindcss postcss autoprefixer
+```
+
+### 2. Generate config files
+
+```bash
+npx tailwindcss init -p
+```
+
+---
+
+### 3. Configure `tailwind.config.js`
+
+```js
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}"
+  ],
+  theme: {
+    extend: {},
+  },
+  plugins: [],
+}
+```
+
+---
+
+### 4. Add Tailwind to CSS
+
+In `src/index.css`:
+
+```css
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+```
+
+---
+
+## 📦 Build for Production
+
+```bash
+npm run build
+```
+
+---
+
+## 🧠 What I Learned
+
+* React component structure
+* Vite fast development setup
+* Tailwind utility-first styling
+* Context API for cart management
+* Responsive UI design
+
+---
+
+## 🚧 Future Improvements
+
+* User authentication
+* Payment gateway integration
+* Backend (Node + Express)
+* MongoDB database
+* Wishlist feature
+
+---
+
+## 👨‍💻 Author
+
+**Saurav Suman**
+
+## 📄 License
+
+This project is for educational purposes only and not affiliated with Amazon.
+
+---
+
+⭐ If you like this project, give it a star!
